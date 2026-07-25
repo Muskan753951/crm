@@ -7,8 +7,6 @@ node_modules/
 /client/dist/
 
 # Local Environment Variables
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -26,10 +24,10 @@ lerna-debug.log*
 Thumbs.db
 
 # IDE configurations
-.vscode/
 .idea/
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+config.bat
